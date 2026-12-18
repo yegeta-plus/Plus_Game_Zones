@@ -1,0 +1,13 @@
+{
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": ["node_modules", ".git", "firebase-debug.log"]
+    }
+  ],
+  "firestore": {
+    "database": "ai-studio-pluszonefinancee-81b56110-6dcb-4d53-93e5-bd5cf2918283",
+    "rules": "firestore.rules"
+  }
+}
