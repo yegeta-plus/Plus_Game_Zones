@@ -57,9 +57,14 @@ service cloud.firestore {
       allow write: if false;
     }
 
-    // Fallback rule for other operational collections
+    // Daily aggregates are written only by the authorized server function.
+    match /game_counter_daily_summaries/{summaryId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
     match /{document=**} {
-      allow read, write: if true;
+      allow read, write: if false;
     }
   }
 }

@@ -84,6 +84,7 @@ import { BrandLogo } from '../common/BrandLogo';
 import { FutureCashflowForecast } from './FutureCashflowForecast';
 import { ONBOARDING_STORAGE_KEY } from '../onboarding/onboardingSteps';
 import { ShopOperatingHoursModal } from '../common/ShopOperatingHoursModal';
+import { GameCounterDailySummaryCard } from './GameCounterDailySummaryCard';
 
 interface DashboardViewProps {
   currentUser: UserProfile;
@@ -681,6 +682,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </button>
         </div>
       </div>
+
+      <GameCounterDailySummaryCard hideBalances={hideBalances} />
 
       {/* 2. Top Metric Cards Row (Hero Ledger + PROMINENT WEEKLY AVERAGE INCOME + Monthly KPIs) */}
       <div id="tour-dashboard-kpis" data-tour="dashboard-kpis" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-3.5">
